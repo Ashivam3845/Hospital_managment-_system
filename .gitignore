@@ -1,0 +1,21 @@
+# Ignore JDK
+jdk17/
+
+# Ignore database files created by file-based H2
+Backend/*/data/
+data/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Java Build directories
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend
+Frontend/node_modules/
+Frontend/build/
+Frontend/.env
